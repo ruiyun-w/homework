@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Project Specific - Generated Data & Models
+workspace/
+output/
+qwen2.5-finetuned-repo-assistant/
+finetune_data.jsonl
+verification_results.txt
+*.log
+
+# System
+.DS_Store
+Thumbs.db
